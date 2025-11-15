@@ -1,0 +1,20 @@
+4,4,3,4,4,1
+A, Aardvark
+B, Baboon
+C, Canary
+
+AAAA
+AAAA
+AAAA
+AAAA
+
+BBBB
+BBBB
+BBBB
+BBBB
+
+CCCC
+CCCC
+CCCC
+CCCC
+
